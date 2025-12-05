@@ -1,0 +1,9 @@
+<launch>
+
+  <node pkg="slam_toolbox" type="async_slam_toolbox_node" name="slam_toolbox" output="screen">
+    <rosparam command="load" file="$(find slam_toolbox)/config/mapper_params_online_async.yaml" />
+  </node>
+
+  <node pkg="rviz" type="rviz" name="rviz" args="-d $(find unitree_move_base)/config/move_base.rviz"/>
+
+</launch>
